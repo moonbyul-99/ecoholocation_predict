@@ -1,0 +1,8 @@
+bayes_result/
+mutation_csv/
+phase_1/
+phase_3/
+
+*.csv 
+*.xlsx 
+all_mutation
